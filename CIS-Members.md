@@ -1,4 +1,4 @@
-#Cities
+# Cities
 -------
 Adams
 Adrian
@@ -237,7 +237,7 @@ Yachats
 Yamhill
 Yoncalla
 
-#Counties
+# Counties
 Baker County
 Benton County
 Clatsop County
