@@ -41,7 +41,6 @@ Coquille
 Cornelius
 Cove
 Central Point
-Coquille Urban Renewal Agency
 Corvallis
 Creswell
 Cottage Grove
@@ -64,7 +63,6 @@ Elgin
 Elkton
 Enterprise
 Estacada
-Forest Grove Urban Renewal Agency
 Falls City
 Florence
 Fossil
@@ -155,7 +153,6 @@ North Powder
 Newport
 North Bend
 North Plains
-North Santiam Sewer Authority
 Nyssa
 Oakland
 Oakridge
@@ -186,7 +183,6 @@ Scio
 Scotts Mills
 Scappoose
 Seaside
-Springfield Economic Development Agency
 Seneca
 Shaniko
 Shady Cove
@@ -244,7 +240,6 @@ Yoncalla
 #Counties
 Baker County
 Benton County
-Crook County Road Agency
 Clatsop County
 Columbia County
 Coos County
